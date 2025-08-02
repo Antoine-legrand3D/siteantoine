@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=0.8, maximum-scale=0.8, user-scalable=no"
+    />
+    <title>AntoineLegrand.com</title>
+    <link rel="icon" href="./icons/logoALfinal3.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Section HERO --------------------  -->
+      <div id="fixedDiv">
+        <div class="logo-text">AntoineLegrand.com</div>
+        <!-- Burger menu ici plus tard -->
+        <div class="burger-menu" id="burgerMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+
+      <div id="dropdownMenu" class="hidden">
+        <nav>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact Me</a>
+        </nav>
+      </div>
+      <!-- Burger-menu FIXED  -->
+
+      <section class="hero-container" id="home">
+        <header>
+          <div class="lang-toggle" id="langToggle">
+            <span class="label-fr"></span>
+            <div class="toggle-circle"></div>
+            <span class="label-en"></span>
+          </div>
+          <!-- Point ->>>>  -->
+          <!-- NAV -----  -->
+          <nav class="navbar">
+            <div class="contentdots">
+              <ul class="dots-container">
+                <li class="dots"></li>
+                <li class="dots"></li>
+                <li class="dots"></li>
+              </ul>
+            </div>
+
+            <!-- TEST FR  -->
+
+            <!-- test fr  -->
+            <div class="nav-wrapper">
+              <ul class="navlinks" id="navlinks">
+                <li><a href="#" data-en="HOME" data-fr="ACCUEIL">HOME</a></li>
+                <img src="./icons/line-navb.svg" alt="bardeco" />
+
+                <li>
+                  <a href="#about" data-en="ABOUT" data-fr="A PROPOS">ABOUT</a>
+                </li>
+                <img src="./icons/line-navb.svg" alt="bardeco" />
+                <li><a href="#services">SERVICES</a></li>
+              </ul>
+              <div class="btn-contact">
+                <a
+                  href="#contact"
+                  class="btn"
+                  id="btncontact"
+                  data-en="Contact me"
+                  data-fr="Contactez moi"
+                  >Contact me</a
+                >
+              </div>
+            </div>
+          </nav>
+        </header>
+        <div class="logo">
+          <!-- habillage fond -----  -->
+          <div class="line-logo"></div>
+          <div class="corner-line"></div>
+        </div>
+
+        <!-- FLEX-TEXT-VIDEO  -->
+        <div class="flex-video-container">
+          <div class="text-P">
+            <span class="colorhi">Hi,</span> I'm
+            <span class="antoine">ANTOINE</span>
+            <span class="legrand">LEGRAND</span>
+
+            <div class="text-hero">
+              <img src="./icons/symbol_text.svg" alt="icon" class="text-icon" />
+              <p
+                data-en="FREELANCE 3D ARTIST <br />
+              Low Poly Modeling, 3D Digital Sculpture, <br />
+              Animations, Jewelry Design, 3DPrint, <br />
+              Augmented Reality,<br />
+              Videos Editor,"
+                data-fr="INFOGRAPHISTE 3D INDEPENDANT <br />
+Modélisation Low Poly, Sculpture 3D numérique, <br />
+Animations, Design de bijoux, Impression 3D, <br />
+Réalité augmentée, <br />
+Montage vidéo,"
+              >
+                FREELANCE 3D ARTIST <br />
+                Low Poly Modeling, 3D Digital Sculpture, <br />
+                Animations, Jewelry Design, 3DPrint, <br />
+                Augmented Reality,<br />
+                Videos Editor,
+              </p>
+            </div>
+          </div>
+          <div class="landing-img">
+            <img src="./icons/Labague.svg" alt="test" class="img-overflow" />
+          </div>
+          <div class="play-container">
+            <div class="video-modal" id="videoModal">
+              <!-- videocontent  -->
+              <div class="video-content">
+                <iframe
+                  id="vimeoPlayer"
+                  src="https://player.vimeo.com/video/1106192957?autoplay=1&muted=0"
+                  frameborder="0"
+                  allow="autoplay; fullscreen"
+                  allowfullscreen
+                ></iframe>
+                <span class="close-btn" id="closeVideo">&times;</span>
+              </div>
+            </div>
+            <div class="play-wrapper">
+              <img class="playbtn" src="./icons/logo.png" alt="img" />
+              <div class="playvideo">
+                <span class="text-play">PLAY VIDEO</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="wrapper-bottom">
+          <div class="scrolldown-background">
+            <p class="scroll-text">SCROLL DOWN</p>
+
+            <div class="image"></div>
+            <div class="image2"></div>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION ABOUT  -->
+      <section class="about" id="about">
+        <div class="flex-contain-about">
+          <div class="pictureme"></div>
+          <div class="iphone">
+            <img
+              src="./icons/phone.svg"
+              alt="iphone"
+              class="iphone"
+              aria-hidden="true"
+            />
+            <div class="illu-phone">
+              <img
+                src="./icons/illustrationphone.png"
+                alt="img"
+                aria-hidden="true"
+              />
+            </div>
+          </div>
+          <div class="text-about" id="animabout">
+            <h2 class="texta" data-en="ABOUT ME" data-fr="A PROPOS DE MOI">
+              ABOUT ME
+            </h2>
+
+            <div
+              class="french"
+              data-en="“I'm a French 36 years old passionate 3D Artist and Modeler with a strong eye
+                for detail and a love for bringing ideas to life through digital
+                sculpting and 3Dmodeling."
+              data-fr="“Je suis un infographiste 3D et modélisateur passionné de 36 ans, avec un sens aigu du détail et une passion pour donner vie aux idées grâce à la sculpture numérique et à la modélisation 3D."
+            >
+              <p>
+                “I'm a French 36 years old passionate 3D Artist and Modeler with
+                a strong eye for detail and a love for bringing ideas to life
+                through digital sculpting and 3Dmodeling.
+              </p>
+            </div>
+
+            <div
+              class="french"
+              data-en="I provide high-quality assets for games, Jewelry Design and 3D
+                .stl for print, with a focus on both hard-surface and organic
+                modeling in Zbrush mostly."
+              data-fr="Je fournis des assets de haute qualité pour les jeux, des conceptions de bijoux et des fichiers 3D (.stl) pour impression, avec un accent sur la modélisation hard-surface et organique, principalement dans ZBrush."
+            >
+              <p>
+                I provide high-quality assets for games, Jewelry Design and 3D
+                .stl for print, with a focus on both hard-surface and organic
+                modeling in Zbrush mostly.
+              </p>
+            </div>
+
+            <div
+              class="french"
+              data-en="With a solid background in software like Blender Maya, ZBrush,
+                Substance Painter, Unreal Engine 5, I strive to combine
+                technical skill with artistic vision.”"
+              data-fr=" J'ai une solide expérience sur des logiciels tels que Blender, Maya, ZBrush, Substance Painter et Unreal Engine 5, je combine compétences techniques et vision artistique.“"
+            >
+              <p>
+                With a solid background in software like Blender Maya, ZBrush,
+                Substance Painter, Unreal Engine 5, I strive to combine
+                technical skill with artistic vision.”
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION CARROUSSEL  -->
+
+      <section class="slider-section">
+        <div class="carousel-wrapper">
+          <div class="lightbox" id="lightbox">
+            <div class="lightbox-content">
+              <img id="lightbox-img" src="" alt="Agrandie" />
+              <button class="lightbox-close" id="lightbox-close">
+                &times;
+              </button>
+            </div>
+          </div>
+
+          <button class="nav left">
+            <i class="fa-solid fa-angles-left"></i>
+          </button>
+
+          <div class="carousel">
+            <!-- 20 cartes -->
+            <div class="card"><img src="./pictures/photo1.jpg" /></div>
+            <div class="card"><img src="./pictures/photo2.jpg" /></div>
+            <div class="card"><img src="./pictures/photo3.jpg" /></div>
+            <div class="card"><img src="./pictures/photo4.jpg" /></div>
+            <div class="card"><img src="./pictures/photo5.jpg" /></div>
+            <div class="card"><img src="./icons/bague.jpg" /></div>
+            <div class="card"><img src="./pictures/photo7.jpg" /></div>
+            <div class="card"><img src="./pictures/photo8.jpg" /></div>
+            <div class="card"><img src="./pictures/photo11.jpg" /></div>
+            <div class="card"><img src="./pictures/photo12.jpg" /></div>
+            <div class="card"><img src="./pictures/photo13.jpg" /></div>
+            <div class="card"><img src="./pictures/photo14.jpg" /></div>
+            <div class="card"><img src="./pictures/photo15.jpg" /></div>
+            <div class="card"><img src="./pictures/photo16.jpg" /></div>
+            <div class="card"><img src="./pictures/photo17.jpg" /></div>
+            <div class="card"><img src="./pictures/photo18.jpg" /></div>
+            <div class="card"><img src="./pictures/photo19.jpg" /></div>
+            <div class="card"><img src="./pictures/photo20.jpg" /></div>
+            <div class="card"><img src="./pictures/photo21.png" /></div>
+            <div class="card"><img src="./pictures/photo22.jpg" /></div>
+          </div>
+          <button class="nav right">
+            <i class="fa-solid fa-angles-right"></i>
+          </button>
+        </div>
+      </section>
+      <!-- FIN SECTION ABOUT ME et SLIDER -->
+
+      <section class="theservices" id="services">
+        <div class="row1">
+          <div class="service-card">
+            <div class="logoVec">
+              <img src="./icons/logo-3Dmodeling.png" alt="" />
+            </div>
+
+            <p class="textcard">
+              High-quality 3D models for products, Video games, 3D print,
+              Jewelry, optimized for realistic rendering,animation, or real-time
+              engines.
+            </p>
+            <div class="image-overlay">
+              <img src="./icons/fondcard.png" alt="img" />
+            </div>
+            <div class="glass-bg"></div>
+            <h2 class="text-service">3D MODELING</h2>
+          </div>
+          <div class="service-card">
+            <div class="logoVec">
+              <img src="./icons/jewel.png" alt="" />
+            </div>
+            <p class="textcard">
+              3D-designed rings crafted in ZBrush for precise and stunning 3D
+              printing — custom, detailed, and ready to cast.
+            </p>
+            <div class="image-overlay">
+              <img src="./icons/fondcard.png" alt="img" />
+            </div>
+            <div class="glass-bg"></div>
+            <h2 class="text-service">3D Jewelry Design</h2>
+          </div>
+          <div class="service-card">
+            <div class="logoVec">
+              <img src="./icons/pcbluiding.png" alt="" />
+            </div>
+            <p class="textcard">
+              Personalized hardware advice, assisted ordering, and optional
+              assembly — build the perfect PC for your needs and budget.
+            </p>
+            <div class="image-overlay">
+              <img src="./icons/fondcard.png" alt="img" />
+            </div>
+            <div class="glass-bg"></div>
+            <h2 class="text-service">PC Building Specialist</h2>
+          </div>
+        </div>
+
+        <div class="row1">
+          <div class="service-card">
+            <div class="logoVec">
+              <img src="./icons/video.png" alt="" />
+            </div>
+
+            <p class="textcard">
+              Professional video editing to elevate your content — smooth cuts,
+              effects, and storytelling that captivates your audience.
+            </p>
+
+            <div class="image-overlay">
+              <img src="./icons/fondcard.png" alt="img" />
+            </div>
+            <div class="glass-bg"></div>
+            <h2 class="text-service">Video Editor</h2>
+          </div>
+          <div class="service-card">
+            <div class="logoVec">
+              <img src="./icons/Layer2.png" alt="" />
+            </div>
+            <p class="textcard">
+              Interactive AR experiences for mobile, web, or retail — merging
+              digital creativity with the real world.
+            </p>
+            <div class="image-overlay">
+              <img src="./icons/fondcard.png" alt="img" />
+            </div>
+            <div class="glass-bg"></div>
+            <h2 class="text-service">Augmented Reality</h2>
+          </div>
+          <div class="service-card">
+            <div class="logoVec">
+              <img src="./icons/Frontend.png" alt="" />
+            </div>
+            <p class="textcard">
+              Modern landing page that brings your brand to life with clean
+              layouts and seamless user experience.
+            </p>
+            <div class="image-overlay">
+              <img src="./icons/fondcard.png" alt="img" />
+            </div>
+            <div class="glass-bg"></div>
+            <h2 class="text-service">Front-End Web design</h2>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION CONTACT  -->
+      <section class="contact" id="contact">
+        <div class="glassform"></div>
+        <div class="wrapper-contact">
+          <div class="squarecontact">
+            <div class="wrappercol">
+              <h1 class="contact-lets">Let's work together</h1>
+              <p class="text-P1">Got an idea, a project, or just a question?</p>
+              <p class="text-P2">
+                Send me a message — I'm available! <br />
+                @mubostudio.contact@gmail.com
+              </p>
+            </div>
+
+            <a href="#contact" class="contact-button">
+              CONTACT <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+          <img class="computer" src="./icons/computer.png" alt="img" />
+        </div>
+      </section>
+
+      <!-- fin section contact  -->
+
+      <!-- debut footer  -->
+
+      <section class="footer">
+        <div class="wrapperfooter">
+          <img
+            src="./icons/logoALfinal3.svg"
+            alt="logofooter"
+            class="logofooter"
+          />
+          <span class="url">AntoineLegrand.com</span>
+          <div class="RSimg">
+            <ul class="linksRS">
+              <li>
+                <a
+                  class="rs1"
+                  href="https://www.artstation.com/antoinestrife"
+                  target="_blank"
+                  ><img src="./icons/artstation.svg" alt="img-artstation"
+                /></a>
+              </li>
+              <li>
+                <a class="rs2" href="https://youtube.com" target="_blank"
+                  ><img src="./icons/youtube.svg" alt="img-youtube"
+                /></a>
+              </li>
+              <li>
+                <a class="rs3" href="https://twitter.com" target="_blank"
+                  ><img src="./icons/X.svg" alt="img-X"
+                /></a>
+              </li>
+
+              <li>
+                <a class="rs4" href="https://www.instagram.com/antoine_legrand_cgi/" target="_blank"
+                  ><img src="./icons/instagram.svg" alt="img-instagram"
+                /></a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="backtohome">
+            <a href="#home" class="linktotop">
+              <i class="fa-solid fa-arrow-up-from-bracket"></i>
+            </a>
+          </div>
+        </div>
+
+        
+      </section>
+
+      <!-- DIV WRAPPER ------------ FIN -->
+    </div>
+
+    <!-- FORMULAIRE SLIDE-IN -->
+    <div id="contact-form-container" class="form-container">
+      <div class="form-arc">
+        <svg viewBox="0 0 100 25" preserveAspectRatio="none">
+          <path
+            d="M0,25 Q50,0 100,25 L100,0 L0,0 Z"
+            fill="rgba(255,255,255,0.2)"
+          />
+        </svg>
+      </div>
+  
+      <form
+        action="https://formsubmit.co/mubostudio.contact@gmail.com"
+        method="POST"
+        class="contact-form"
+      >
+        <input type="text" name="_honey" style="display: none" />
+
+        <input type="hidden" name="_template" value="table" />
+        <input
+          type="hidden"
+          name="_next"
+          value="https://antoine-legrand.netlify.app/merci.html"
+        />
+        <div class="form-header">
+          <h2 class="textcontact">Send a message</h2>
+          <button type="button" id="close-form" class="close-btna">×</button>
+        </div>
+
+        <label class="textcontact" for="nom">Last Name *</label>
+        <input type="text" id="nom" name="nom" required />
+
+        <label class="textcontact" for="prenom">First Name *</label>
+        <input type="text" id="prenom" name="prenom" required />
+
+        <label class="textcontact" for="email">Email *</label>
+        <input type="email" id="email" name="email" required />
+
+        <label class="textcontact" for="message">Type your message *</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button class="textcontact" type="submit">SUBMIT</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

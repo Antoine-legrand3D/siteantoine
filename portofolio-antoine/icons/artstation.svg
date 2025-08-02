@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 213.6 192.93">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="Layer_4" data-name="Layer 4">
+      <polyline class="cls-1" points="18.63 109.1 63.87 30.6 113.1 111.77"/>
+      <path class="cls-1" d="m91.81,0s103.78,190.27,105.11,188.94c.97-.97,10.54-29.14,15.57-44.09,1.96-5.8,1.32-12.16-1.76-17.46L141.69,8.04c-2.87-4.98-8.2-8.04-13.94-8.04h-35.95.01Z"/>
+      <path class="cls-1" d="m0,147.69h136.15l22.39,38.72c1.68,2.9-.41,6.52-3.75,6.52H22.18L0,149.02"/>
+    </g>
+  </g>
+</svg>

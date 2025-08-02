@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 81.78 106.14">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: #fff;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        font-family: Michroma-Regular, Michroma;
+      }
+
+      .cls-2, .cls-4 {
+        font-size: 6px;
+      }
+
+      .cls-3 {
+        font-size: 10px;
+      }
+
+      .cls-4 {
+        letter-spacing: .2em;
+      }
+
+      .cls-5 {
+        fill: none;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 4px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g id="Layer_3" data-name="Layer 3">
+      <g id="Layer_8" data-name="Layer 8">
+        <rect x="2.22" y="2.22" width="77.33" height="77.33" rx="8.56" ry="8.56"/>
+        <text class="cls-2" transform="translate(49.84 75.87)"><tspan x="0" y="0">.com</tspan></text>
+      </g>
+    </g>
+  </g>
+  <g id="Layer_4" data-name="Layer 4">
+    <g id="Layer_5" data-name="Layer 5">
+      <path class="cls-1" d="m8.1,70.99c-.3,0-.49-.34-.34-.61L41.05,8.85c.57-1.08,2.05-1.09,2.62,0l24.4,45.73c.15.27-.04.61-.34.61l-9.9-.08c-.69,0-1.33-.4-1.67-1.03l-10.26-18.71c-1.63-2.97-5.7-2.95-7.3.03l-19.06,35.37c-.07.13-.2.21-.34.21h-11.1Z"/>
+      <path class="cls-1" d="m46.93,46.5l7.71,13.19c.33.56.91.91,1.53.92l13.72.19c.57,0,1.09.33,1.37.84l5.06,9.12-26.57.24-12.54-23.67c-.28-.53.08-1.18.65-1.18l8.33-.06c.29,0,.57.16.72.42Z"/>
+    </g>
+  </g>
+  <g id="Layer_6" data-name="Layer 6">
+    <rect class="cls-5" x="2" y="2" width="77.78" height="77.78" rx="10.09" ry="10.09"/>
+  </g>
+  <g id="Layer_10" data-name="Layer 10">
+    <path class="cls-1" d="m26.83,78.68l6.19-12.1c.28-.58,1.1-.6,1.41-.03l6.45,11.97-14.06.16Z"/>
+  </g>
+  <g id="Layer_12" data-name="Layer 12">
+    <g id="Layer_13" data-name="Layer 13">
+      <text class="cls-3" transform="translate(7.71 103.33)"><tspan x="0" y="0">LEGRAND</tspan></text>
+    </g>
+  </g>
+  <g id="Layer_14" data-name="Layer 14">
+    <g id="Layer_15" data-name="Layer 15">
+      <text class="cls-4" transform="translate(8.65 91.17)"><tspan x="0" y="0">ANTOINE</tspan></text>
+    </g>
+  </g>
+</svg>
